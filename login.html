@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الدخول</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      direction: rtl;
+      margin: 0;
+      padding: 0;
+      background-color: rgba(22, 68, 193, 0.3);
+    }
+    /* شريط علوي */
+    .header {
+      background-color: rgba(9, 24, 181, 0.7);
+      color: white;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 18px;
+    }
+    .box {
+      margin: 60px auto 20px;
+      padding: 20px;
+      border: 1px solid #ccc;
+      width: 300px;
+      border-radius: 10px;
+      background: #fff;
+    }
+    input, button {
+      margin: 10px;
+      padding: 10px;
+      width: 80%;
+    }
+    /* أيقونات تحت */
+    .icons {
+      display: flex;
+      justify-content: space-between;
+      margin: 40px 50px;
+    }
+    .icon-card {
+      background: white;
+      border: 2px solid #008000;
+      border-radius: 15px;
+      padding: 20px;
+      width: 180px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #008000;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .icon-card:hover {
+      background: #008000;
+      color: white;
+      transform: scale(1.05);
+    }
+    /* زر الرجوع */
+    .back-btn {
+      margin-top: 30px;
+      padding: 10px 20px;
+      background: #c62828;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    .back-btn:hover {
+      background: #8e0000;
+    }
+  </style>
+</head>
+<body>
+  <!-- الشريط -->
+  <div class="header">
+    <span>الموقع الطلابي</span>
+    <span>كلية التجارة جامعة الأزهر</span>
+  </div>
+
+  <div class="box" id="login-box">
+    <h1>تسجيل الدخول</h1>
+    <input type="text" id="username" placeholder="رقم الطالب"><br>
+    <input type="password" id="password" placeholder="كلمة المرور"><br>
+    <button onclick="login()">دخول</button>
+  </div>
+
+  <!-- الأيقونات -->
+  <div class="icons" id="icons-section">
+    <div class="icon-card">أعضاء هيئة التدريس</div>
+    <div class="icon-card">عميد الكلية</div>
+  </div>
+
+  <script>
+    function login() {
+      const user = "30302102303173";
+      const pass = "2022382";
+      const inputUser = document.getElementById("username").value;
+      const inputPass = document.getElementById("password").value;
+
+      if (inputUser === user && inputPass === pass) {
+        document.body.innerHTML = `
+          <div class="header">
+            <span>الموقع الطلابي</span>
+            <span>كلية التجارة جامعة الأزهر</span>
+          </div>
+          <div style="padding:20px; text-align:right;">
+            <h3>الطالب : كمال عادل هاشم رمضان</h3>
+            <h3>القسم : محاسبة "انجليزي"</h3>
+            <h3>الفرقة : الثالثة</h3>
+            <h3>رقم الجلوس : 2022382</h3>
+            <div style="padding:20px; text-align:left;">
+              <h3>الحالة : ناجح </h3>
+
+              <table border="2" width="100%" style="border-collapse: collapse; text-align:center; background:#fff; margin-bottom:20px;">
+                <tr>
+                  <th>المادة</th>
+                  <th>الاساليب و النماذج</th>
+                  <th>محاسبة مالية متقدمة</th>
+                  <th>محاسبة تكاليف</th>
+                  <th>محاسبة حكومية</th>
+                  <th>محاسبة الزكاة و الضرائب</th>
+                  <th>ادارة الموارد البشرية</th>
+                </tr>
+                <tr>
+                  <td>التقدير</td>
+                  <td>ل</td>
+                  <td>ج</td>
+                  <td>ج</td>
+                  <td>م</td>
+                  <td>ج</td>
+                  <td>ل</td>
+                </tr>
+              </table>
+
+              <table border="2" width="100%" style="border-collapse: collapse; text-align:center; background:#fff; margin-bottom:20px;">
+                <tr>
+                  <th>المادة</th>
+                  <th>القرءان الكريم</th>
+                  <th>مبادئ المراجعة</th>
+                  <th>المحاسبة الادارية</th>
+                  <th>التفسير</th>
+                  <th>التنمية و التخطيط الاقتصادي</th>
+                  <th>الاسواق المالية و البورصات</th>
+                  <th>ادارة المواد</th>
+                </tr>
+                <tr>
+                  <td>التقدير</td>
+                  <td>ل</td>
+                  <td>ل</td>
+                  <td>ج</td>
+                  <td>ج ج</td>
+                  <td>ل</td>
+                  <td>ج</td>
+                  <td>ج ج</td>
+                </tr>
+              </table>
+
+              <table border="2" width="30%" style="border-collapse: collapse; text-align:center; background:#fff; margin-bottom:20px;">
+                <tr>
+                  <th>مادة التخلف</th>
+                  <th>س 2</th>
+                </tr>
+                <tr>
+                  <td>القرءان الكريم</td>
+                  <td>ل</td>
+                </tr>
+              </table>
+
+              <button class="back-btn" onclick="location.reload()">رجوع</button>
+            </div>
+          </div>
+        `;
+      } else {
+        alert("جاري التحديث");
+      }
+    }
+  </script>
+</body>
+</html>
